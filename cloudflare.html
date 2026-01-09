@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Brickell LLC - Premium IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <svg id="logo-icon" class="h-8 w-8 text-blue-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                    <span id="logo-text" class="font-bold text-xl tracking-tight text-slate-900 md:text-white transition-colors">PC Brickell LLC</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="nav-text text-slate-200 text-sm font-medium transition-colors hover:text-blue-500">Home</a>
+                    <a href="#services" class="nav-text text-slate-200 text-sm font-medium transition-colors hover:text-blue-500">Services</a>
+                    <a href="#about" class="nav-text text-slate-200 text-sm font-medium transition-colors hover:text-blue-500">About</a>
+                    <a href="#contact" class="nav-text text-slate-200 text-sm font-medium transition-colors hover:text-blue-500">Contact</a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none transition-colors">
+                        <svg class="w-4 h-4 mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="inline-flex items-center justify-center p-2 rounded-md focus:outline-none text-white hover:bg-white/10">
+                        <svg id="menu-icon-open" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+                        <svg id="menu-icon-close" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 shadow-lg">
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-blue-600 hover:bg-slate-50 mobile-link">Home</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-blue-600 hover:bg-slate-50 mobile-link">Services</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-blue-600 hover:bg-slate-50 mobile-link">About</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-blue-600 hover:bg-slate-50 mobile-link">Contact</a>
+                <a href="#contact" class="w-full flex items-center justify-center mt-4 px-4 py-2 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-blue-600 hover:bg-blue-700 mobile-link">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative bg-slate-900 pt-16 pb-32 overflow-hidden">
+        <div class="absolute inset-0">
+            <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&q=80&w=2070" alt="Modern office technology" />
+            <div class="absolute inset-0 bg-slate-900/80 mix-blend-multiply" aria-hidden="true"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                PC Brickell LLC
+            </h1>
+            <p class="mt-6 text-xl text-slate-300 max-w-3xl">
+                Premier IT support, computer repair, and technology consulting for businesses and residents in the heart of Brickell. Fast, reliable, and professional.
+            </p>
+            
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 md:text-lg md:px-10 transition-transform hover:scale-105">
+                    Schedule Service
+                    <svg class="ml-2 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="#services" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-100 bg-slate-800 hover:bg-slate-700 md:text-lg md:px-10 transition-transform hover:scale-105">
+                    View Solutions
+                </a>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3 max-w-2xl">
+                <div class="flex items-center text-slate-300">
+                    <svg class="flex-shrink-0 w-5 h-5 text-green-400 mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-12 12-4-4"/></svg>
+                    <span>Same-Day Service</span>
+                </div>
+                <div class="flex items-center text-slate-300">
+                    <svg class="flex-shrink-0 w-5 h-5 text-green-400 mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-12 12-4-4"/></svg>
+                    <span>Certified Technicians</span>
+                </div>
+                <div class="flex items-center text-slate-300">
+                    <svg class="flex-shrink-0 w-5 h-5 text-green-400 mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-12 12-4-4"/></svg>
+                    <span>Satisfaction Guarantee</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div id="services" class="py-16 bg-white sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base font-semibold text-blue-600 tracking-wide uppercase">Our Expertise</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                    Comprehensive IT Solutions
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-slate-500 mx-auto">
+                    We handle everything from minor glitches to major infrastructure projects.
+                </p>
+            </div>
+
+            <div class="mt-16">
+                <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Service 1 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">Computer Repair</h3>
+                                <p class="mt-5 text-base text-slate-500">Expert diagnostics and repair for PCs, Laptops, and Macs. Hardware replacements, screen repairs, and more.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">Network Solutions</h3>
+                                <p class="mt-5 text-base text-slate-500">WiFi installation, router configuration, and secure network setup for homes and small businesses.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">Cybersecurity</h3>
+                                <p class="mt-5 text-base text-slate-500">Virus removal, malware protection, and security audits to keep your sensitive data safe.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">Custom Builds</h3>
+                                <p class="mt-5 text-base text-slate-500">High-performance custom PC builds for gaming, workstations, or specialized industrial use.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">Data Recovery</h3>
+                                <p class="mt-5 text-base text-slate-500">Professional data recovery services for failed hard drives, SSDs, and accidental deletions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="pt-6">
+                        <div class="flow-root bg-slate-50 rounded-lg px-6 pb-8 h-full hover:shadow-xl transition-shadow duration-300 border border-slate-100">
+                            <div class="-mt-6">
+                                <div>
+                                    <span class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-md shadow-lg">
+                                        <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>
+                                    </span>
+                                </div>
+                                <h3 class="mt-8 text-lg font-medium text-slate-900 tracking-tight">IT Consulting</h3>
+                                <p class="mt-5 text-base text-slate-500">Strategic technology advice to help optimize your business workflow and infrastructure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="bg-slate-50 overflow-hidden">
+        <div class="relative max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+            <div class="hidden lg:block bg-slate-50 absolute top-0 bottom-0 left-3/4 w-screen"></div>
+            <div class="mx-auto text-base max-w-prose lg:grid lg:grid-cols-2 lg:gap-8 lg:max-w-none">
+                <div>
+                    <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">About Us</h2>
+                    <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                        Your Local Tech Experts in Brickell
+                    </h3>
+                </div>
+            </div>
+            <div class="mt-8 lg:grid lg:grid-cols-2 lg:gap-8">
+                <div class="relative lg:row-start-1 lg:col-start-2">
+                    <svg class="hidden lg:block absolute top-0 right-0 -mt-20 -mr-20 block h-full w-48 text-slate-100 transform translate-x-1/2" fill="currentColor" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                        <polygon points="50,0 100,0 50,100 0,100" />
+                    </svg>
+                    <div class="relative text-base mx-auto max-w-prose lg:max-w-none">
+                        <figure>
+                            <div class="aspect-w-12 aspect-h-7 lg:aspect-none">
+                                <img class="rounded-lg shadow-lg object-cover object-center w-full h-80" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=1740" alt="Team working on computers" />
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+                <div class="mt-8 lg:mt-0">
+                    <div class="text-base max-w-prose mx-auto lg:max-w-none">
+                        <p class="text-lg text-slate-500">
+                            PC Brickell LLC was founded with a simple mission: to provide high-quality, transparent, and efficient IT support to the Brickell community. We understand that downtime costs money, and we are dedicated to getting your systems back online as quickly as possible.
+                        </p>
+                    </div>
+                    <div class="mt-5 prose prose-indigo text-slate-500 mx-auto lg:max-w-none lg:row-start-1 lg:col-start-1">
+                        <p>
+                            Whether you are a remote worker needing a reliable home office setup, a gamer looking for the ultimate rig, or a small business requiring managed IT services, our team of certified professionals is here to help.
+                        </p>
+                        <ul class="mt-8 space-y-4">
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm">1</span>
+                                <span class="ml-3 text-base text-slate-500">Over 10 years of industry experience.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm">2</span>
+                                <span class="ml-3 text-base text-slate-500">Locally owned and operated in Miami.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm">3</span>
+                                <span class="ml-3 text-base text-slate-500">Transparent pricing with no hidden fees.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="bg-white py-16 px-4 sm:px-6 lg:px-8 lg:py-24">
+        <div class="relative max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                
+                <!-- Contact Info -->
+                <div class="lg:col-span-1">
+                    <h2 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                        Get in Touch
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-500">
+                        Ready to upgrade your tech or need urgent repairs? Contact us today for a free consultation.
+                    </p>
+                    
+                    <div class="mt-8 space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-blue-600" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </div>
+                            <div class="ml-3 text-base text-slate-500">
+                                <p>support@pcbrickell.com</p>
+                                <p class="mt-1">info@pcbrickell.com</p>
+                            </div>
+                        </div>
+
+                         <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-blue-600" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="ml-3 text-base text-slate-500">
+                                <p>Quick turnaround times</p>
+                                <p class="mt-1">Emergency service available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-2 bg-slate-50 rounded-2xl p-8 shadow-sm border border-slate-100">
+                    <form class="grid grid-cols-1 gap-y-6">
+                        <div>
+                            <label htmlFor="name" class="block text-sm font-medium text-slate-700">Full Name</label>
+                            <div class="mt-1">
+                                <input type="text" name="name" id="name" autoComplete="name" class="py-3 px-4 block w-full shadow-sm focus:ring-blue-500 focus:border-blue-500 border-slate-300 rounded-md border" placeholder="John Doe">
+                            </div>
+                        </div>
+                        <div>
+                            <label htmlFor="email" class="block text-sm font-medium text-slate-700">Email</label>
+                            <div class="mt-1">
+                                <input id="email" name="email" type="email" autoComplete="email" class="py-3 px-4 block w-full shadow-sm focus:ring-blue-500 focus:border-blue-500 border-slate-300 rounded-md border" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div>
+                            <label htmlFor="phone" class="block text-sm font-medium text-slate-700">Phone</label>
+                            <div class="mt-1">
+                                <input type="text" name="phone" id="phone" autoComplete="tel" class="py-3 px-4 block w-full shadow-sm focus:ring-blue-500 focus:border-blue-500 border-slate-300 rounded-md border" placeholder="(305) 555-0123">
+                            </div>
+                        </div>
+                        <div>
+                            <label htmlFor="message" class="block text-sm font-medium text-slate-700">How can we help?</label>
+                            <div class="mt-1">
+                                <textarea id="message" name="message" rows="4" class="py-3 px-4 block w-full shadow-sm focus:ring-blue-500 focus:border-blue-500 border border-slate-300 rounded-md" placeholder="Describe your issue..."></textarea>
+                            </div>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full inline-flex justify-center py-3 px-6 border border-transparent shadow-sm text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2">
+                        <svg class="h-8 w-8 text-blue-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                        <span class="font-bold text-2xl tracking-tight">PC Brickell LLC</span>
+                    </div>
+                    <p class="mt-4 text-slate-400 max-w-sm">
+                        Providing top-tier IT support and computer repair services to the Brickell community and greater Miami area.
+                    </p>
+                    <div class="flex space-x-6 mt-6">
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">Facebook</span>
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">Instagram</span>
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">Twitter</span>
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            <span class="sr-only">LinkedIn</span>
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-slate-300 tracking-wider uppercase">Services</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Computer Repair</a></li>
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Network Setup</a></li>
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Data Recovery</a></li>
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Business IT</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-slate-300 tracking-wider uppercase">Company</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#about" class="text-base text-slate-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="text-base text-slate-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-base text-slate-400 hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-slate-800 pt-8">
+                <p class="text-base text-slate-400 text-center">
+                    &copy; 2024 PC Brickell LLC. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle logic
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuIconOpen.classList.toggle('hidden');
+            menuIconClose.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIconOpen.classList.remove('hidden');
+                menuIconClose.classList.add('hidden');
+            });
+        });
+
+        // Scroll effect logic
+        const navbar = document.getElementById('navbar');
+        const navTextElements = document.querySelectorAll('.nav-text');
+        const logoText = document.getElementById('logo-text');
+        const logoIcon = document.getElementById('logo-icon');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        
+        function handleScroll() {
+            if (window.scrollY > 20) {
+                // Scrolled state (White background)
+                navbar.classList.add('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.remove('bg-transparent', 'py-4');
+                
+                logoText.classList.remove('md:text-white');
+                logoText.classList.add('text-slate-900');
+                
+                logoIcon.classList.remove('text-blue-500');
+                logoIcon.classList.add('text-blue-600');
+
+                mobileMenuBtn.classList.remove('text-white');
+                mobileMenuBtn.classList.add('text-slate-600', 'hover:bg-slate-100');
+                mobileMenuBtn.classList.remove('hover:bg-white/10');
+                
+                navTextElements.forEach(el => {
+                    el.classList.remove('text-slate-200');
+                    el.classList.add('text-slate-600');
+                });
+                
+            } else {
+                // Top state (Transparent)
+                navbar.classList.remove('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.add('bg-transparent', 'py-4');
+                
+                logoText.classList.add('md:text-white');
+                logoText.classList.remove('text-slate-900');
+
+                logoIcon.classList.add('text-blue-500');
+                logoIcon.classList.remove('text-blue-600');
+
+                mobileMenuBtn.classList.add('text-white');
+                mobileMenuBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+                mobileMenuBtn.classList.add('hover:bg-white/10');
+                
+                navTextElements.forEach(el => {
+                    el.classList.add('text-slate-200');
+                    el.classList.remove('text-slate-600');
+                });
+            }
+        }
+
+        window.addEventListener('scroll', handleScroll);
+        // Initial check in case page is reloaded halfway down
+        handleScroll();
+    </script>
+</body>
+</html>
